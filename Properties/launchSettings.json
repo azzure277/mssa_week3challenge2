@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "mssa_week3challenge2": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
